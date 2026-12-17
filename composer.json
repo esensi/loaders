@@ -22,13 +22,13 @@
         "illuminate/contracts": "^10.0|^11.0|^12.0",
         "illuminate/config": "^10.0|^11.0|^12.0",
         "illuminate/support": "^10.0|^11.0|^12.0",
-        "symfony/yaml": "^6.0|^7.0",
+        "symfony/yaml": "^6.4.50|^7.4.23",
         "laravel/helpers": "^1.7.0"
     },
     "require-dev": {
         "fakerphp/faker": "^1.21",
         "mockery/mockery": "^1.6",
-        "phpunit/phpunit": "^11.5.3",
+        "phpunit/phpunit": "^11.5.50",
         "phpspec/phpspec": "^7.2"
     },
     "autoload": {
