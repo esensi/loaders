@@ -19,9 +19,9 @@
     "license": "MIT",
     "require": {
         "php": "^8.2",
-        "illuminate/contracts": "^10.0|^11.0|^12.0",
-        "illuminate/config": "^10.0|^11.0|^12.0",
-        "illuminate/support": "^10.0|^11.0|^12.0",
+        "illuminate/contracts": "^11.0|^12.0",
+        "illuminate/config": "^11.0|^12.0",
+        "illuminate/support": "^11.0|^12.0",
         "symfony/yaml": "^6.4.50|^7.4.23",
         "laravel/helpers": "^1.7.0"
     },

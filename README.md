@@ -8,7 +8,7 @@ Esensi/Loaders uses [PHP traits](http://culttt.com/2014/06/25/php-traits) to sup
 
 ## Note
 
-This `Esensi/Loaders` is specifically designed to be compatible with the [Laravel Framework ^10](https://laravel.com) and may not be compatible as a stand-alone dependency or as part of another framework.
+This `Esensi/Loaders` is specifically designed to be compatible with the [Laravel](https://laravel.com) 11.x and 12.x and may not be compatible as a stand-alone dependency or as part of another framework.
 
 ## Quick Start
 
